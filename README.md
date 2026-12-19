@@ -1,9 +1,12 @@
 # Robotic Arms Lab
 
-A bilingual Arduino course from Creativity Oasis. Open [the course homepage](index.html) and choose English or العربية. Both modules include three projects, an interactive simulation, wiring diagrams, code and movement challenges.
+[Open the course in English](https://qoraraf.github.io/build_robotic_arms/?lang=en) · [افتح الدورة بالعربية](https://qoraraf.github.io/build_robotic_arms/?lang=ar)
+
+A bilingual Arduino course from Creativity Oasis. The outline lists all ten modules. Modules 1–3 contain eight interactive projects in total, with simulations, wiring diagrams, code and challenges. Modules 4–10 are planned.
 
 - [Servo motor basics](module-01.html) covers positioning, push buttons and a potentiometer.
 - [Two-link robotic arm](module-02.html) covers assembly, alignment and independent control of two joints.
+- [2D inverse kinematics](module-03.html) uses XY targets, two 100 mm links and a live angle calculation. FindAngles prints the result. AimAtPoint checks the example travel limits before commanding D3 and D5.
 
 ## Run the course
 

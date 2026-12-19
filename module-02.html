@@ -387,11 +387,8 @@ function backLabel(){
  return '<a class="courseBack" href="'+$('home').getAttribute('href')+'">'+I('ArrowLeft')+tr('Course outline','خطة الدورة')+'</a><span aria-hidden="true" class="slash">/</span>'
 }
 function finishLink(){
- const to=moduleNumber===1?'module-02.html':'index.html'
- const label=moduleNumber===1?tr('Start Module 2','ابدأ الوحدة الثانية'):tr('Back to course','العودة إلى الدورة')
- return '<a class="courseNext" href="'+to+'?lang='+(ar?'ar':'en')+'">'+label+I('ArrowRight')+'</a>'
+ return '<a class="courseNext" href="module-03.html?lang='+(ar?'ar':'en')+'">'+tr('Start Module 3','ابدأ الوحدة الثالثة')+I('ArrowRight')+'</a>'
 }
-
 function save(){try{localStorage.setItem(key,JSON.stringify(state))}catch{saved=false}}
 function notify(s){$('toast').textContent=s;$('toast').className='visible';clearTimeout(msgTimer);msgTimer=setTimeout(()=>$('toast').className='',3300)}
 const count=()=>state.done.filter(Boolean).length
